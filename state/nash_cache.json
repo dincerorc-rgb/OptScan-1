@@ -729,21 +729,21 @@
  },
  "HOOD": {
   "ticker": "HOOD",
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "etf": false,
-  "mcap": 59117252608.0,
-  "short_pct": 0.044899996,
-  "inst_pct": 0.81491,
+  "mcap": 66483269632.0,
+  "short_pct": 0.0468,
+  "inst_pct": 0.81061995,
   "op_margin": 0.45651,
   "rev_growth_q": 0.118,
   "cash": 24828999680.0,
   "debt": 22552000512.0,
   "fcf_ttm": null,
   "shares": 793425151.0,
-  "fwd_pe": 19.217203,
-  "peg": 1.0922,
+  "fwd_pe": 21.61167,
+  "peg": 0.37,
   "eps_growth": -0.164,
-  "price": 65.65,
+  "price": 73.83,
   "fcf_q": [
    1204000000.0,
    696000000.0,
@@ -785,7 +785,7 @@
    -909000000.0
   ],
   "misses_4q": 2,
-  "ret5_vs_spy_pp": 67.7
+  "ret5_vs_spy_pp": 132.3
  },
  "GOOGL": {
   "ticker": "GOOGL",
