@@ -1,21 +1,21 @@
 {
  "MSFT": {
   "ticker": "MSFT",
-  "asof": "2026-11-11",
+  "asof": "2026-12-04",
   "etf": false,
-  "mcap": 3959349575680.0,
-  "short_pct": 0.0088,
-  "inst_pct": 0.75655,
-  "op_margin": 0.49757,
+  "mcap": 3341787594752.0,
+  "short_pct": 0.009,
+  "inst_pct": 0.76941,
+  "op_margin": 0.47104,
   "rev_growth_q": 0.188,
   "cash": 64509001728.0,
   "debt": 133930999808.0,
   "fcf_ttm": 2994125056.0,
   "shares": 7426194552.0,
-  "fwd_pe": 22.035328,
-  "peg": 1.6129,
+  "fwd_pe": 18.592152,
+  "peg": 1.51,
   "eps_growth": 0.323,
-  "price": 533.16,
+  "price": 450.0,
   "fcf_q": [
    18633000000.0,
    19639000000.0,
@@ -57,7 +57,7 @@
    59475000000.0
   ],
   "misses_4q": 0,
-  "ret5_vs_spy_pp": -5.8
+  "ret5_vs_spy_pp": -25.9
  },
  "AAPL": {
   "ticker": "AAPL",
@@ -664,21 +664,21 @@
  },
  "OKLO": {
   "ticker": "OKLO",
-  "asof": "2026-11-25",
+  "asof": "2026-12-04",
   "etf": false,
-  "mcap": 3749560576.0,
-  "short_pct": 0.2188,
-  "inst_pct": 0.49321,
+  "mcap": 3858922496.0,
+  "short_pct": 0.2336,
+  "inst_pct": 0.49423,
   "op_margin": -85.870735,
   "rev_growth_q": null,
   "cash": 2501829120.0,
   "debt": 4409000.0,
   "fcf_ttm": -552209152.0,
   "shares": 195289593.0,
-  "fwd_pe": -16.89457,
+  "fwd_pe": -17.387327,
   "peg": null,
   "eps_growth": null,
-  "price": 19.2,
+  "price": 19.76,
   "fcf_q": [
    -199831000.0,
    -141683000.0,
@@ -720,11 +720,11 @@
    -10142085.0
   ],
   "misses_4q": 3,
-  "ret5_vs_spy_pp": 27.5
+  "ret5_vs_spy_pp": 29.7
  },
  "SPY": {
   "ticker": "SPY",
-  "asof": "2026-11-24",
+  "asof": "2026-12-04",
   "etf": true
  },
  "HOOD": {
@@ -1034,21 +1034,21 @@
  },
  "HIMS": {
   "ticker": "HIMS",
-  "asof": "2026-11-27",
+  "asof": "2026-12-04",
   "etf": false,
-  "mcap": 3434141696.0,
+  "mcap": 3485712640.0,
   "short_pct": 0.26770002,
-  "inst_pct": 0.71810997,
+  "inst_pct": 0.71898,
   "op_margin": -0.06387,
   "rev_growth_q": 0.486,
   "cash": 712220992.0,
   "debt": 1560755968.0,
   "fcf_ttm": 573203392.0,
   "shares": 226034799.0,
-  "fwd_pe": 48.83333,
-  "peg": 1.7988,
+  "fwd_pe": 49.566666,
+  "peg": null,
   "eps_growth": null,
-  "price": 14.65,
+  "price": 14.87,
   "fcf_q": [
    25974000.0,
    -68193000.0,
@@ -1090,7 +1090,7 @@
    -33778000.0
   ],
   "misses_4q": 3,
-  "ret5_vs_spy_pp": 46.0
+  "ret5_vs_spy_pp": 77.3
  },
  "AMZN": {
   "ticker": "AMZN",
