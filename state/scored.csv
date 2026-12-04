@@ -110,7 +110,7 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-10-28|options_map|UUUU|CALL,2026-10-28,options_map,UUUU,CALL,C,,0.52,8.29,-13.39,-37.15,1,0,stop,20,-1.9
 2026-10-29|options_map|UUUU|CALL,2026-10-29,options_map,UUUU,CALL,C,,0.52,8.23,-19.93,-30.62,1,0,stop,20,-2.13
 2026-11-03|options_map|UUUU|CALL,2026-11-03,options_map,UUUU,CALL,C,,0.52,7.26,-7.16,-11.29,1,0,stop,20,-1.0
-2026-11-04|options_map|UUUU|CALL,2026-11-04,options_map,UUUU,CALL,C,,0.52,7.24,-4.28,-12.57,1,0,stop,20,-1.0
+2026-11-04|options_map|UUUU|CALL,2026-11-04,options_map,UUUU,CALL,C,,0.52,7.24,-4.28,-12.29,1,0,stop,20,-1.0
 2026-11-06|options_map|UUUU|PUT,2026-11-06,options_map,UUUU,PUT,B,,0.6,6.71,1.79,,1,0,stop,18,-1.0
 2026-11-11|options_map|UUUU|PUT,2026-11-11,options_map,UUUU,PUT,C,,0.52,6.8,17.06,,0,1,target,15,4.0
 2026-11-12|options_map|UUUU|PUT,2026-11-12,options_map,UUUU,PUT,B,,0.6,6.9,20.58,,0,1,target,14,9.0
@@ -150,7 +150,7 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-11-17|options_map|MSFT|CALL,2026-11-17,options_map,MSFT,CALL,B,,0.6,506.4,-2.03,,1,0,stop,11,-1.0
 2026-11-18|options_map|MSFT|CALL,2026-11-18,options_map,MSFT,CALL,C,,0.52,510.5,-4.03,,1,0,stop,10,-1.0
 2026-11-19|options_map|MSFT|CALL,2026-11-19,options_map,MSFT,CALL,C,,0.52,514.0,-4.11,,1,0,stop,9,-1.45
-2026-12-02|options_map|MSFT|CALL,2026-12-02,options_map,MSFT,CALL,A,,0.7,475.46,,,1,0,stop,1,-12.73
+2026-12-02|options_map|MSFT|CALL,2026-12-02,options_map,MSFT,CALL,A,,0.7,475.46,,,1,0,stop,1,-11.2
 2026-09-25|options_map|SPY|PUT,2026-09-25,options_map,SPY,PUT,B,,0.6,768.92,-0.09,1.16,0,1,time,20,0.29
 2026-09-28|options_map|SPY|PUT,2026-09-28,options_map,SPY,PUT,C,,0.52,768.45,-0.83,0.4,0,1,time,20,0.03
 2026-09-29|options_map|SPY|PUT,2026-09-29,options_map,SPY,PUT,C,,0.52,764.4,-1.92,-0.69,0,0,time,20,-0.15
@@ -175,8 +175,8 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-10-30|options_map|SPY|CALL,2026-10-30,options_map,SPY,CALL,B,,0.6,751.39,-2.14,-2.46,0,0,time,20,-0.1
 2026-11-02|options_map|SPY|CALL,2026-11-02,options_map,SPY,CALL,B,,0.6,753.6,-0.12,-1.93,0,0,time,20,-0.08
 2026-11-03|options_map|SPY|CALL,2026-11-03,options_map,SPY,CALL,B,,0.6,752.66,-0.36,-1.83,0,0,time,20,-0.07
-2026-11-04|options_map|SPY|PUT,2026-11-04,options_map,SPY,PUT,B,,0.6,767.29,0.97,3.65,0,1,target,20,2.06
-2026-11-04|run|SPY|CALL,2026-11-04,run,SPY,CALL,S,PULLBACK/QM,0.6,779.42,-2.52,-5.15,1,,never,20,
+2026-11-04|options_map|SPY|PUT,2026-11-04,options_map,SPY,PUT,B,,0.6,767.29,0.97,3.66,0,1,target,20,2.06
+2026-11-04|run|SPY|CALL,2026-11-04,run,SPY,CALL,S,PULLBACK/QM,0.6,779.42,-2.52,-5.16,1,,never,20,
 2026-11-05|options_map|SPY|PUT,2026-11-05,options_map,SPY,PUT,B,,0.6,767.33,1.33,,0,1,target,19,2.06
 2026-11-05|run|SPY|CALL,2026-11-05,run,SPY,CALL,S,PULLBACK/QM,0.6,779.42,-2.86,,1,,untriggered,19,
 2026-11-09|options_map|SPY|PUT,2026-11-09,options_map,SPY,PUT,C,,0.52,753.1,1.75,,0,1,target,17,1.13
@@ -184,8 +184,8 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-11-12|options_map|SPY|PUT,2026-11-12,options_map,SPY,PUT,C,,0.52,759.81,5.78,,0,1,target,14,1.49
 2026-11-13|options_map|SPY|PUT,2026-11-13,options_map,SPY,PUT,C,,0.52,759.77,9.21,,0,1,target,13,1.49
 2026-11-19|options_map|SPY|CALL,2026-11-19,options_map,SPY,CALL,C,,0.52,714.97,1.87,,1,0,stop,9,-1.0
-2026-11-25|options_map|SPY|CALL,2026-11-25,options_map,SPY,CALL,C,,0.52,716.7,3.15,,0,,open,5,
-2026-11-26|options_map|SPY|CALL,2026-11-26,options_map,SPY,CALL,C,,0.52,716.7,3.15,,0,,open,5,
+2026-11-25|options_map|SPY|CALL,2026-11-25,options_map,SPY,CALL,C,,0.52,716.7,3.14,,0,,open,5,
+2026-11-26|options_map|SPY|CALL,2026-11-26,options_map,SPY,CALL,C,,0.52,716.7,3.14,,0,,open,5,
 2026-11-27|options_map|SPY|CALL,2026-11-27,options_map,SPY,CALL,C,,0.52,716.7,,,0,,open,4,
 2026-11-27|options_map|SPY|PUT,2026-11-27,options_map,SPY,PUT,C,,0.52,728.32,,,0,,open,4,
 2026-12-03|options_map|SPY|PUT,2026-12-03,options_map,SPY,PUT,B,,0.6,736.99,,,,,open,0,
@@ -286,7 +286,7 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-11-24|options_map|META|PUT,2026-11-24,options_map,META,PUT,C,,0.52,597.6,-8.15,,0,,open,6,
 2026-11-25|options_map|META|PUT,2026-11-25,options_map,META,PUT,C,,0.52,589.82,-6.39,,0,,open,5,
 2026-11-27|options_map|META|CALL,2026-11-27,options_map,META,CALL,C,,0.52,628.96,,,0,,open,4,
-2026-12-02|options_map|META|CALL,2026-12-02,options_map,META,CALL,C,,0.52,647.97,,,1,0,stop,1,-24.37
+2026-12-02|options_map|META|CALL,2026-12-02,options_map,META,CALL,C,,0.52,647.97,,,1,0,stop,1,-24.68
 2026-12-03|options_map|META|CALL,2026-12-03,options_map,META,CALL,C,,0.52,629.73,,,,,open,0,
 2026-09-29|options_map|MU|CALL,2026-09-29,options_map,MU,CALL,A,,0.7,1070.8,-2.36,-13.26,1,0,stop,20,-1.0
 2026-09-30|options_map|MU|CALL,2026-09-30,options_map,MU,CALL,B,,0.6,1078.71,0.86,-8.85,1,0,stop,20,-1.0
@@ -466,5 +466,5 @@ key,date,source,ticker,direction,grade,setup,p,ref,r5,r20,invalidated,outcome,st
 2026-11-25|options_map|NVDA|PUT,2026-11-25,options_map,NVDA,PUT,C,,0.52,155.38,3.1,,0,,open,5,
 2026-11-26|options_map|NVDA|PUT,2026-11-26,options_map,NVDA,PUT,C,,0.52,149.3,-0.85,,0,,open,5,
 2026-11-27|options_map|NVDA|PUT,2026-11-27,options_map,NVDA,PUT,C,,0.52,149.3,,,0,,open,4,
-2026-12-02|options_map|NVDA|CALL,2026-12-02,options_map,NVDA,CALL,B,,0.6,156.67,,,1,0,stop,1,-15.75
+2026-12-02|options_map|NVDA|CALL,2026-12-02,options_map,NVDA,CALL,B,,0.6,156.67,,,1,0,stop,1,-15.67
 2026-12-03|options_map|NVDA|PUT,2026-12-03,options_map,NVDA,PUT,C,,0.52,149.53,,,,,open,0,
