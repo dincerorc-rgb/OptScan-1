@@ -109,3 +109,5 @@ date,ticker,setup,bias,spot,prior,lr,post,feats,p_be_mdl,p_be_mkt,edge_pp,usable
 2026-12-03,IREN,BEARDOWN,SHORT,17.0,0.552,2.32,0.741,rs_with;adx_strong;nash_with;tape_with,0.631,0.507,12.4,8.7
 2026-12-04,IREN,BEARDOWN,SHORT,14.48,0.552,2.32,0.741,rs_with;adx_strong;nash_with;tape_with,0.633,0.509,12.3,8.7
 2026-12-05,IREN,BEARDOWN,SHORT,14.48,0.552,2.32,0.741,rs_with;adx_strong;nash_with;tape_with,0.634,0.509,12.5,8.8
+2026-12-08,IREN,BEARDOWN,SHORT,13.27,0.563,2.3,0.748,rs_with;adx_strong;nash_with;tape_with,0.669,0.575,9.4,5.0
+2026-12-08,CRWV,BEARDOWN,SHORT,45.23,0.539,1.49,0.636,rs_with;nash_with;tape_with,0.573,0.527,4.6,1.1
