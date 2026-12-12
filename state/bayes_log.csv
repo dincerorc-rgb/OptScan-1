@@ -117,3 +117,4 @@ date,ticker,setup,bias,spot,prior,lr,post,feats,p_be_mdl,p_be_mkt,edge_pp,usable
 2026-12-10,AAPL,PULLBACK,LONG,352.27,0.613,1.14,0.644,tt_full;rs_with;tape_against,,,,
 2026-12-10,IREN,BEARDOWN,SHORT,14.29,0.563,1.58,0.671,rs_with;adx_strong;pcr_against;nash_with;tape_with,,,,
 2026-12-11,IREN,BEARDOWN,SHORT,13.74,0.563,2.3,0.748,rs_with;adx_strong;nash_with;tape_with,,,,
+2026-12-12,IREN,BEARDOWN,SHORT,12.06,0.563,2.3,0.748,rs_with;adx_strong;nash_with;tape_with,0.625,0.484,14.2,10.4
