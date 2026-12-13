@@ -1,18 +1,18 @@
 {
- "date": "2026-12-06",
- "n": 87,
+ "date": "2026-12-13",
+ "n": 103,
  "lr": {
-  "tt_full": 0.918,
-  "tt_weak": 0.862,
-  "rs_with": 1.375,
-  "rs_against": 0.867,
-  "vol_surge": 1.268,
-  "adx_strong": 1.776,
-  "rsi_hot": 1.525,
-  "pcr_against": 0.607,
-  "tape_with": 1.009,
-  "tape_against": 0.945,
-  "nash_with": 1.231,
-  "nash_against": 1.511
+  "tt_full": 0.894,
+  "tt_weak": 0.865,
+  "rs_with": 1.318,
+  "rs_against": 0.838,
+  "vol_surge": 1.271,
+  "adx_strong": 1.596,
+  "rsi_hot": 1.408,
+  "pcr_against": 0.617,
+  "tape_with": 1.043,
+  "tape_against": 0.896,
+  "nash_with": 1.261,
+  "nash_against": 1.343
  }
 }
