@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "monitor": {
-  "date": "2026-12-15",
-  "up4": 1,
-  "dn4": 1,
-  "r5": 1.5,
-  "r10": 1.33,
-  "q_up25": 1,
-  "q_dn25": 3,
-  "regime": "CONSTRUCTIVE \u2014 normal MB, sell \u2153 at +8%"
+  "date": "2026-12-16",
+  "up4": 2,
+  "dn4": 4,
+  "r5": 0.24,
+  "r10": 0.3,
+  "q_up25": 4,
+  "q_dn25": 14,
+  "regime": "WEAK \u2014 few MBs; watch selling-exhaustion reversals, quarter size"
  },
  "ants_watch": [],
  "mb": [],
