@@ -543,3 +543,4 @@ ts_utc,date,source,ticker,direction,grade,setup,spot,entry,target,stop,invalid,p
 2026-12-17T18:35Z,2026-12-17,options_map,AMD,CALL,B,,501.09,501.09,600.0,490.0,490.0,0.6,AMD  spot 501.09
 2026-12-17T18:35Z,2026-12-17,options_map,MU,CALL,B,,836.67,836.67,1000.0,800.0,800.0,0.6,MU  spot 836.67
 2026-12-17T18:35Z,2026-12-17,options_map,DRAM,CALL,B,,43.68,43.68,48.0,43.0,43.0,0.6,DRAM  spot 43.68
+2026-12-17T23:00Z,2026-12-17,options_map,IREN,PUT,B,,13.19,13.19,10.0,15.0,15.0,0.6,IREN  spot 13.19
