@@ -560,3 +560,4 @@ ts_utc,date,source,ticker,direction,grade,setup,spot,entry,target,stop,invalid,p
 2026-12-21T21:47Z,2026-12-21,options_map,MU,CALL,C,,800.0,800.0,1000.0,700.0,700.0,0.52,MU  spot 800.00
 2026-12-21T21:47Z,2026-12-21,options_map,DRAM,CALL,C,,42.06,42.06,48.0,40.0,40.0,0.52,DRAM  spot 42.06
 2026-12-21T21:47Z,2026-12-21,options_map,UUUU,CALL,C,,5.82,5.82,7.0,5.0,5.0,0.52,UUUU  spot 5.82
+2026-12-21T22:41Z,2026-12-21,run,IREN,PUT,S,BEARDOWN,13.5,,,,15.62,0.76,🔴 BUY PUTS IREN 13.50  BEARDOWN SHORT ★3
