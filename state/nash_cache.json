@@ -1004,21 +1004,21 @@
  },
  "HIMS": {
   "ticker": "HIMS",
-  "asof": "2026-12-18",
+  "asof": "2026-12-25",
   "etf": false,
-  "mcap": 3083695360.0,
+  "mcap": 3108308736.0,
   "short_pct": 0.2794,
-  "inst_pct": 0.72062,
+  "inst_pct": 0.72072,
   "op_margin": -0.06387,
   "rev_growth_q": 0.486,
   "cash": 712220992.0,
   "debt": 1560755968.0,
   "fcf_ttm": 573203392.0,
   "shares": 226034799.0,
-  "fwd_pe": 43.85,
+  "fwd_pe": 44.2,
   "peg": null,
   "eps_growth": null,
-  "price": 13.155,
+  "price": 13.26,
   "fcf_q": [
    25974000.0,
    -68193000.0,
@@ -1060,7 +1060,7 @@
    -33778000.0
   ],
   "misses_4q": 3,
-  "ret5_vs_spy_pp": 42.3
+  "ret5_vs_spy_pp": 35.4
  },
  "AMZN": {
   "ticker": "AMZN",
