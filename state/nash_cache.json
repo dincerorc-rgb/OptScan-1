@@ -181,21 +181,21 @@
  },
  "IREN": {
   "ticker": "IREN",
-  "asof": "2026-12-22",
+  "asof": "2026-12-30",
   "etf": false,
-  "mcap": 5728824320.0,
-  "short_pct": 0.3168,
-  "inst_pct": 0.65972,
+  "mcap": 5533620224.0,
+  "short_pct": 0.32389998,
+  "inst_pct": 0.66077006,
   "op_margin": -0.72913,
   "rev_growth_q": -0.05,
   "cash": 3521999872.0,
   "debt": 10215000064.0,
   "fcf_ttm": -8780918784.0,
   "shares": 424357381.0,
-  "fwd_pe": 49.999996,
+  "fwd_pe": 48.296295,
   "peg": null,
   "eps_growth": null,
-  "price": 13.5,
+  "price": 13.04,
   "fcf_q": [
    -4360000000.0,
    -167061000.0,
@@ -237,7 +237,7 @@
    -110335000.0
   ],
   "misses_4q": 0,
-  "ret5_vs_spy_pp": -82.6
+  "ret5_vs_spy_pp": -83.6
  },
  "MP": {
   "ticker": "MP",
@@ -949,21 +949,21 @@
  },
  "NVDA": {
   "ticker": "NVDA",
-  "asof": "2026-12-22",
+  "asof": "2026-12-30",
   "etf": false,
-  "mcap": 3239400177664.0,
-  "short_pct": 0.014400001,
-  "inst_pct": 0.71948,
+  "mcap": 3280079945728.0,
+  "short_pct": 0.016,
+  "inst_pct": 0.71936995,
   "op_margin": 0.66082,
   "rev_growth_q": 1.032,
   "cash": 76730998784.0,
   "debt": 38712999936.0,
   "fcf_ttm": 77337624576.0,
   "shares": 24000000000.0,
-  "fwd_pe": 8.120052,
+  "fwd_pe": 8.21303,
   "peg": 0.16,
   "eps_growth": 1.077,
-  "price": 134.96,
+  "price": 136.67,
   "fcf_q": [
    21400000000.0,
    48587000000.0,
@@ -1005,7 +1005,7 @@
    3808000000.0
   ],
   "misses_4q": 0,
-  "ret5_vs_spy_pp": 295.5
+  "ret5_vs_spy_pp": 303.2
  },
  "HIMS": {
   "ticker": "HIMS",
