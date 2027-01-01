@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "monitor": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "up4": 1,
-  "dn4": 0,
-  "r5": 5.0,
+  "dn4": 3,
+  "r5": 1.0,
   "r10": 3.14,
-  "q_up25": 3,
-  "q_dn25": 10,
+  "q_up25": 2,
+  "q_dn25": 13,
   "regime": "CONSTRUCTIVE \u2014 normal MB, sell \u2153 at +8%"
  },
  "ants_watch": [],
