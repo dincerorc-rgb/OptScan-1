@@ -147,3 +147,5 @@ date,ticker,setup,bias,spot,prior,lr,post,feats,p_be_mdl,p_be_mkt,edge_pp,usable
 2027-01-01,PLTR,COIL,LONG,212.92,0.545,1.08,0.565,tt_full;rs_with;nash_with;tape_against,0.443,0.413,3.0,-0.5
 2027-01-01,IREN,BEARDOWN,SHORT,13.04,0.573,1.18,0.613,rs_with;pcr_against;nash_with;tape_with,0.564,0.525,3.9,-0.4
 2027-01-01,AMZN,COIL,LONG,271.84,0.5,1.06,0.514,tt_full;rs_with;nash_against;tape_against,0.349,0.338,1.0,-2.2
+2027-01-02,IREN,BEARDOWN,SHORT,12.63,0.573,1.18,0.613,rs_with;pcr_against;nash_with;tape_with,0.567,0.528,3.9,-0.1
+2027-01-02,AMZN,COIL,LONG,270.02,0.5,1.06,0.514,tt_full;rs_with;nash_against;tape_against,0.367,0.356,1.1,-2.1
